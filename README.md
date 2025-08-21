@@ -29,3 +29,5 @@ Now simply point your browser to http://localhost:8080 to use the application.
 
 [OOSE Tools]:http://pl.cs.jhu.edu/oose/resources/tools.shtml
 [OOSE Web Java Lecture]: http://pl.cs.jhu.edu/oose/lectures/webjava.shtml
+
+new_line
